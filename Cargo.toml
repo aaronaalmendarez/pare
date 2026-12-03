@@ -1,0 +1,18 @@
+[package]
+name = "pare"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "Fast, offline, instant-recall token filter and cache-safe local proxy for AI coding agents"
+homepage = "https://pare-cli.vercel.app"
+repository = "https://github.com/aaronaalmendarez/pare"
+readme = "README.md"
+keywords = ["cli", "ai", "coding-agent", "mcp", "proxy"]
+categories = ["command-line-utilities", "development-tools"]
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = true
